@@ -1,0 +1,459 @@
+{
+  "version": 2,
+  "candidates": {
+    "candidate-000": "model_v1.py",
+    "candidate-001": "model_v1.py",
+    "candidate-002": "model_v1.py",
+    "candidate-004": "model_v1.py",
+    "candidate-006": "model_v1.py",
+    "candidate-008": "model_v1.py",
+    "candidate-010": "model_v1.py",
+    "candidate-012": "model_v1.py",
+    "candidate-014": "model_v1.py",
+    "candidate-016": "model_v1.py",
+    "candidate-018": "model_v1.py",
+    "candidate-021": "model_v2.py",
+    "candidate-022": "model_v2.py",
+    "candidate-024": "model_v2.py",
+    "candidate-025": "model_v2.py",
+    "candidate-027": "model_v2.py",
+    "candidate-030": "model_v3.py",
+    "candidate-031": "model_v3.py",
+    "candidate-033": "model_v3.py",
+    "candidate-035": "model_v4.py",
+    "candidate-037": "model_v4.py",
+    "candidate-039": "model_v4.py",
+    "candidate-041": "model_v4.py",
+    "candidate-043": "model_v4.py",
+    "candidate-044": "model_v4.py",
+    "candidate-045": "model_v4.py"
+  },
+  "sha256": {
+    "model_v1.py": "98a68962de656affa384f1bba69c48d2983c5b3896ef30ad5b3d8fe811b992a8",
+    "model_v2.py": "6e726209ad32fe848d41061f7355c1eec79f8e77d9911967362638c0976020f7",
+    "model_v3.py": "7c0324f71553a249cbb7a92c9b19c9fb30ed0ee6d9c6ac914547365605b466e6",
+    "model_v4.py": "933e83b63d9bdcf49c23eaacf6b62de8cdf93b441ed9de2d2d0726d0e1d9cd59"
+  },
+  "archived_candidates": [
+    {
+      "candidate": "candidate-000",
+      "model": "model_v1.py",
+      "spec": {}
+    },
+    {
+      "candidate": "candidate-001",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-002",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1,
+        "exchange": "SH"
+      }
+    },
+    {
+      "candidate": "candidate-003",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-004",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1,
+        "exchange": "SZ"
+      }
+    },
+    {
+      "candidate": "candidate-005",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-006",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": 1
+      }
+    },
+    {
+      "candidate": "candidate-007",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-008",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": 1,
+        "exchange": "SH"
+      }
+    },
+    {
+      "candidate": "candidate-009",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-010",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": 1,
+        "exchange": "SZ"
+      }
+    },
+    {
+      "candidate": "candidate-011",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-012",
+      "model": "model_v1.py",
+      "spec": {
+        "reset_gap": true
+      }
+    },
+    {
+      "candidate": "candidate-013",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-014",
+      "model": "model_v1.py",
+      "spec": {
+        "circ_mv": true
+      }
+    },
+    {
+      "candidate": "candidate-015",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-016",
+      "model": "model_v1.py",
+      "spec": {
+        "expand_prefix": true
+      }
+    },
+    {
+      "candidate": "candidate-017",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-018",
+      "model": "model_v1.py",
+      "spec": {
+        "receipt_exclusion": true
+      }
+    },
+    {
+      "candidate": "candidate-019",
+      "model": "model_v1.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-020",
+      "model": "model_v2.py",
+      "spec": {
+        "block_factor": -1
+      }
+    },
+    {
+      "candidate": "candidate-021",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true
+      }
+    },
+    {
+      "candidate": "candidate-022",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-023",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true
+      }
+    },
+    {
+      "candidate": "candidate-024",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-025",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true,
+        "circ_mv": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-026",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-027",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231
+      }
+    },
+    {
+      "candidate": "candidate-028",
+      "model": "model_v2.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-029",
+      "model": "model_v3.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-030",
+      "model": "model_v3.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-031",
+      "model": "model_v3.py",
+      "spec": {
+        "carry_mark": true,
+        "circ_mv": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-032",
+      "model": "model_v3.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-033",
+      "model": "model_v3.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-034",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-035",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "ipo_value": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-036",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-037",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true,
+        "turnover_cap": 0.7
+      }
+    },
+    {
+      "candidate": "candidate-038",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-039",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "nonlinear_replacement": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-040",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-041",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "initial_stat": "zero",
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-042",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-043",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "initial_stat": "median",
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-044",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "initial_stat": "median",
+        "pause_pool": true,
+        "reported_turnover": true
+      }
+    },
+    {
+      "candidate": "candidate-045",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "init_window": 40,
+        "initial_stat": "median",
+        "pause_pool": true
+      }
+    },
+    {
+      "candidate": "candidate-046",
+      "model": "model_v4.py",
+      "spec": {
+        "carry_mark": true,
+        "decay": 0.9230769230769231,
+        "delist": true,
+        "expand_prefix": true,
+        "initial_stat": "median",
+        "pause_pool": true,
+        "reported_turnover": true
+      }
+    }
+  ]
+}
