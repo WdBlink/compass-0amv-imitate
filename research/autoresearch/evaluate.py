@@ -83,7 +83,6 @@ def evaluate(spec: dict, panel=None) -> dict:
     lvl_mape_scaled = float(np.mean(np.abs(ratio_mean * pred_level - off_close)
                                     / off_close) * 100.0)
 
-
     return {
         "metric": mae,
         "mae": mae,
